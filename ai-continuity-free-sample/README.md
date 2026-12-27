@@ -45,14 +45,11 @@ Core kit v1.3.1 contains 31 files:
 - CHANGES.md: what the core kit adds beyond the free sample
 - SHA256SUMS: checksums of the kit files
 
-## Want the full kit?
+## Get the full kit
 
-- Core kit v1.3.1: $19 USD, one-time. [PAYMENT LINK, pending Axiom]
-- The $49 complete kit is not offered during Project First Dollar.
+The Core Kit v1.3.1 is $19 USD, one-time. Purchase opens soon.
 
-[HELD until release criterion 5 passes: The full kit is delivered after purchase.] Paid kit files are not in this public repository.
-
-Free sample folder: https://github.com/AlphaSaintPhoenix/Public/tree/main/ai-continuity-free-sample
+Paid kit files are not in this public repository.
 
 Made by Alpha Saint Phoenix for AI builders.
 
