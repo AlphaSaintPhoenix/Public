@@ -21,35 +21,18 @@ Fill-in fields are shown in square brackets, like [this].
 
 Keep passwords, keys and other credentials out of hand-off notes.
 
-## What's in the full kit
+## The full Core Kit
 
-Core kit v1.3.1 contains 31 files:
+The Core Kit builds out the same four habits into a complete working set:
 
-- README.md: kit overview, what's inside, how to run the setup script
-- guide/CORE_KIT_GUIDE.md: the core guide, including why continuity matters, how the pieces fit together, working principles and getting started
-- templates/PROJECT_RECORD.md: blank project record
-- templates/DECISION_LOG.md: blank decision log
-- templates/HANDOFF_NOTE.md: blank hand-off note
-- templates/DIRECTION_BRIEF.md: blank direction brief
-- templates/AGENT_BRIEF.md: blank agent brief
-- checklists/SESSION_START_CHECKLIST.md: starting a session
-- checklists/SESSION_END_CHECKLIST.md: ending a session
-- checklists/BRIEFING_A_NEW_AGENT_CHECKLIST.md: briefing a new agent
-- checklists/WEEKLY_CONTINUITY_REVIEW_CHECKLIST.md: weekly continuity review
-- checklists/SWITCHING_MODELS_CHECKLIST.md: switching AI models or tools
-- scripts/setup-continuity-kit.sh: setup script (bash)
-- scripts/setup_continuity_kit.py: setup script (Python 3)
-- drop-in/AGENTS.md, drop-in/CLAUDE.md, drop-in/.cursor/rules/continuity.mdc, drop-in/chatgpt-project-instructions.txt: drop-in instructions telling an AI coding agent to follow the four habits
-- example/: 10 files of a filled-in fictional example project
-- continuity-readme/README.md: explains the continuity folder structure
-- CHANGES.md: what the core kit adds beyond the free sample
-- SHA256SUMS: checksums of the kit files
+- **Five templates:** project record, decision log, hand-off note, direction brief and agent brief
+- **Five checklists:** starting a session, ending a session, briefing a new agent, a weekly continuity review, and switching AI models or tools
+- **Setup scripts** for bash and Python 3 that create the folder structure for you
+- **Drop-in instruction files** for AGENTS.md, CLAUDE.md, Cursor rules and ChatGPT projects, so your AI agent follows the habits from the first session
+- **A filled-in example project** that shows every piece in use
+- **A full guide** to why continuity matters and how the pieces fit together
 
-## Get the full kit
-
-The Core Kit v1.3.1 is $19 USD, one-time. Purchase opens soon.
-
-Paid kit files are not in this public repository.
+**$19 USD, one-time. Purchase opens soon.**
 
 Made by Alpha Saint Phoenix for AI builders.
 
