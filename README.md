@@ -21,10 +21,12 @@ Keep your AI coding agents on track from one session to the next. The free sampl
 ```
 Public/
 ├── README.md                      this page
-└── ai-continuity-free-sample/
-    ├── LICENSE                    Creative Commons Attribution 4.0 International
-    ├── README.md                  about the free sample
-    └── SAMPLE.md                  the four habits, the session hand-off note template and the ending-a-session checklist
+├── ai-continuity-free-sample/
+│   ├── LICENSE                    Creative Commons Attribution 4.0 International
+│   ├── README.md                  about the free sample
+│   └── SAMPLE.md                  the four habits, the session hand-off note template and the ending-a-session checklist
+└── assets/
+    └── banner.png
 ```
 
 Made by [Alpha Saint Phoenix](https://alphasaintphoenix.com).
