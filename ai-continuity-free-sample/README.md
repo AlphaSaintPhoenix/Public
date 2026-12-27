@@ -23,17 +23,34 @@ Keep passwords, keys and other credentials out of hand-off notes.
 
 ## What's in the full kit
 
-- Full guide: Why continuity matters, how the pieces fit together, working principles, getting started  
-- Template: project record and decision log  
-- Template: agent brief  
-- Template: direction brief for AI builders  
-- Checklist: starting a session  
-- Checklist: briefing a new agent  
-- Runnable setup scripts (bash and Python)
+Core kit v1.3.1 contains 31 files:
+
+- README.md: kit overview, what's inside, how to run the setup script
+- guide/CORE_KIT_GUIDE.md: the core guide, including why continuity matters, how the pieces fit together, working principles and getting started
+- templates/PROJECT_RECORD.md: blank project record
+- templates/DECISION_LOG.md: blank decision log
+- templates/HANDOFF_NOTE.md: blank hand-off note
+- templates/DIRECTION_BRIEF.md: blank direction brief
+- templates/AGENT_BRIEF.md: blank agent brief
+- checklists/SESSION_START_CHECKLIST.md: starting a session
+- checklists/SESSION_END_CHECKLIST.md: ending a session
+- checklists/BRIEFING_A_NEW_AGENT_CHECKLIST.md: briefing a new agent
+- checklists/WEEKLY_CONTINUITY_REVIEW_CHECKLIST.md: weekly continuity review
+- checklists/SWITCHING_MODELS_CHECKLIST.md: switching AI models or tools
+- scripts/setup-continuity-kit.sh: setup script (bash)
+- scripts/setup_continuity_kit.py: setup script (Python 3)
+- drop-in/AGENTS.md, drop-in/CLAUDE.md, drop-in/.cursor/rules/continuity.mdc, drop-in/chatgpt-project-instructions.txt: drop-in instructions telling an AI coding agent to follow the four habits
+- example/: 10 files of a filled-in fictional example project
+- continuity-readme/README.md: explains the continuity folder structure
+- CHANGES.md: what the core kit adds beyond the free sample
+- SHA256SUMS: checksums of the kit files
 
 ## Want the full kit?
 
-- planned launch prices ($19 core, $49 complete), unproven
+- Core kit v1.3.1: $19 USD, one-time. [PAYMENT LINK, pending Axiom]
+- The $49 complete kit is not offered during Project First Dollar.
+
+[HELD until release criterion 5 passes: The full kit is delivered after purchase.] Paid kit files are not in this public repository.
 
 Free sample folder: https://github.com/AlphaSaintPhoenix/Public/tree/main/ai-continuity-free-sample
 
