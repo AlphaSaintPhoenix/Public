@@ -1,25 +1,26 @@
-# AI Continuity and Builder Direction Kit - Free Sample
+# AI Continuity and Builder Direction Kit: Free Sample
+**[Open the free sample (SAMPLE.md)](SAMPLE.md)**
 
 ## What it is
 
-AI assistants and coding agents start each session mostly fresh, so you end up re-explaining your project, reopening settled decisions and redoing work. This free sample gives you a short written method and two fill-in tools to keep AI coding agents on direction across sessions, starting with a hand-off note at the end of every session.
+AI assistants and coding agents start each session mostly fresh. You end up re-explaining your project, reopening settled decisions and redoing work. This free sample gives you a short method and two fill-in tools that keep your agents on direction from one session to the next.
 
 ## What's in the sample
 
-- A simple method to prevent it: four habits (keep one project record, write decisions down when you make them, end every session with a hand-off note, give clear written direction)  
-- Template: session hand-off note  
-- Checklist: ending a session
+- **The method:** four habits. Keep one project record, write decisions down when you make them, end every session with a hand-off note, and give clear written direction.
+- **Template:** session hand-off note
+- **Checklist:** ending a session
 
 Fill-in fields are shown in square brackets, like [this].
 
 ## Quick start
 
-1. Read the four habits.  
-2. At the end of your next session, work through the ending-a-session checklist.  
-3. Fill in the session hand-off note and save it where the next session will look first.  
+1. Open [SAMPLE.md](SAMPLE.md) and read the four habits.
+2. At the end of your next session, work through the ending-a-session checklist.
+3. Fill in the session hand-off note and save it where the next session will look first.
 4. Start the next session, whether it's you, another assistant or another agent, by reading that note.
 
-Keep passwords, keys and other credentials out of hand-off notes.
+> Keep passwords, keys and other credentials out of hand-off notes.
 
 ## The full Core Kit
 
@@ -32,10 +33,10 @@ The Core Kit builds out the same four habits into a complete working set:
 - **A filled-in example project** that shows every piece in use
 - **A full guide** to why continuity matters and how the pieces fit together
 
-**$19 USD, one-time. Purchase opens soon.**
+**$19 USD, one-time.** The Core Kit isn't on sale yet.
 
 Made by Alpha Saint Phoenix for AI builders.
 
 ## License
 
-The sample content in this repository is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). See LICENSE.
+The sample content in this repository is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0). See [LICENSE](LICENSE).
