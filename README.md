@@ -1,9 +1,11 @@
 # Alpha Saint Phoenix
 
-Free, public resources for people building with AI.
+Free resources from Alpha Saint Phoenix for people building with AI.
 
-## AI Continuity and Builder Direction Kit - Free Sample
+## AI Continuity and Builder Direction Kit: Free Sample
 
-A short method, a session hand-off note template and an ending-a-session checklist for keeping AI coding agents on track across sessions.
+Keep AI coding agents on track from one session to the next: a short method, a session hand-off note template and an ending-a-session checklist.
 
-[Open the free sample](ai-continuity-free-sample/)
+[Open the free sample →](ai-continuity-free-sample/SAMPLE.md)
+
+Sample content is licensed under CC BY 4.0; see [the sample's LICENSE](ai-continuity-free-sample/LICENSE).
