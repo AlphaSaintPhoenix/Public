@@ -1,4 +1,4 @@
-# AI Continuity and Builder Direction Kit - Free Sample
+# AI Continuity and Builder Direction Kit: Free Sample
 
 This free sample has three parts: a short overview of the method, the session hand-off note template, and the ending-a-session checklist. Fill-in fields are shown in square brackets, like [this]. Replace them with your own details.
 
@@ -6,7 +6,7 @@ This free sample has three parts: a short overview of the method, the session ha
 
 # Part 1 - Guide: Keeping continuity in AI work
 
-## A simple method to prevent it
+## A simple method for keeping continuity across AI sessions
 
 The method has four habits. They work together, and each one is simple enough to keep up during real work.
 
